@@ -1,11 +1,10 @@
-
 # Hi there 👋, I'm Shraddha Ashoka
 
 ### Computer Science Engineering Student | Software Developer | AI/ML Enthusiast
 
-I'm a **Computer Science Engineering student from Bengaluru, India**, interested in **Software Engineering, Artificial Intelligence, Machine Learning, Computer Vision, and Generative AI**.
+I'm a **Computer Science Engineering student from Bengaluru, India**, passionate about building practical software applications and exploring **Artificial Intelligence, Machine Learning, Computer Vision and Full-Stack Development**.
 
-I enjoy building practical applications that combine intelligent technologies with reliable software, with a particular interest in **backend systems, developer tools, AI-powered applications, APIs, and secure software engineering**.
+I enjoy developing applications that combine problem-solving, intelligent technologies and user-focused design. My interests include **software engineering, AI-powered applications, web development, computer vision and secure software systems**.
 
 ---
 
@@ -13,12 +12,13 @@ I enjoy building practical applications that combine intelligent technologies wi
 
 * 🎓 B.E. Computer Science & Engineering student, Class of 2027
 * 💻 Interested in Software Engineering and Full-Stack Development
-* 🤖 Exploring Artificial Intelligence, Machine Learning & Deep Learning
+* 🤖 Exploring Artificial Intelligence, Machine Learning and Deep Learning
 * 👁️ Interested in Computer Vision and Image Processing
-* 🧠 Exploring Generative AI, RAG and intelligent systems
-* 🔐 Interested in secure and reliable software
-* 🧪 Building applications using APIs, testing and static analysis
-* 🌱 Currently strengthening my skills in backend development, AI/ML and software engineering
+* 🧠 Exploring Generative AI, RAG and AI-powered applications
+* 🌐 Building responsive and interactive web applications
+* 🔐 Interested in secure, reliable and maintainable software
+* 🧪 Exploring software testing, static analysis and code quality
+* 🌱 Continuously learning and building projects across software development and AI/ML
 
 ---
 
@@ -26,7 +26,7 @@ I enjoy building practical applications that combine intelligent technologies wi
 
 ### Programming Languages
 
-**Python · TypeScript · JavaScript · SQL · HTML · CSS**
+**Python · JavaScript · TypeScript · SQL · HTML · CSS**
 
 ### AI / Machine Learning
 
@@ -34,19 +34,19 @@ I enjoy building practical applications that combine intelligent technologies wi
 
 ### Frameworks & Libraries
 
-**FastAPI · Flask · React.js · PyTorch · Scikit-learn · OpenCV · NumPy · Pandas**
+**React.js · FastAPI · Flask · PyTorch · Scikit-learn · OpenCV · NumPy · Pandas**
 
 ### Web Development
 
-**React.js · TypeScript · JavaScript · HTML5 · CSS3 · REST APIs · Vite**
+**React.js · TypeScript · JavaScript · Vite · HTML5 · CSS3 · Responsive Web Design**
 
-### Databases & Tools
+### Databases & Developer Tools
 
 **MySQL · SQLite · Git · GitHub · VS Code · NetworkX**
 
 ### Software Engineering
 
-**Static Analysis · Security Analysis · Unit Testing · Debugging · Code Quality Analysis · API Development · AST-based Analysis**
+**Object-Oriented Programming · Static Analysis · Security Analysis · Unit Testing · Debugging · Code Quality Analysis · AST-based Analysis**
 
 ---
 
@@ -75,7 +75,7 @@ Codebase Doctor treats scanned repositories as **untrusted input** and analyzes 
 
 **Tech:** Python · FastAPI · SQLAlchemy · SQLite · Ruff · Bandit · Semgrep · pip-audit · Python AST · NetworkX · React · TypeScript · Vite · Tailwind CSS · Recharts · Monaco Editor
 
-🔗 **Repository:**
+🔗 **Repository:**  
 https://github.com/shraddhaA2/CODEBASE-DOCTOR
 
 ---
@@ -89,103 +89,104 @@ PrivateDoc AI processes documents locally and retrieves relevant passages for qu
 ### Highlights
 
 * 🔒 Local document processing
-* 📄 PDF extraction with PyMuPDF
+* 📄 PDF extraction using PyMuPDF
 * 🔍 OCR support using Tesseract
 * 🧠 Local sentence-transformer embeddings
 * ⚡ FAISS vector similarity search
 * 📑 Page-aware document chunking
 * 🔗 Page-level source citations
 * 🤖 Optional local LLM integration
-* 🌐 React + FastAPI architecture
+* 🌐 Interactive React-based web interface
 * 🚫 No cloud AI dependency for the core RAG pipeline
 
 **Tech:** Python · FastAPI · Pydantic · React · TypeScript · Vite · PyMuPDF · Tesseract · Sentence Transformers · FAISS · SQLite
 
-🔗 **Repository:**
+🔗 **Repository:**  
 https://github.com/shraddhaA2/privatedoc-ai
 
 ---
 
 ## ✍️ Handwritten Amharic Character Recognition
 
-A computer vision and machine learning project focused on recognizing handwritten Amharic characters using **transfer learning and machine learning classifiers**.
+**A computer vision and machine learning project that recognizes handwritten Amharic characters using transfer learning and traditional machine learning classifiers.**
 
 ### Highlights
 
-* Prepared and analyzed a handwritten character dataset
-* Applied grayscale conversion and noise filtering
-* Used Otsu thresholding and bounding-box detection
-* Applied centering, padding, resizing and image normalization
-* Used pretrained CNN architectures for feature extraction
+* Prepared and analyzed a handwritten Amharic character dataset
+* Implemented image preprocessing and noise reduction
+* Applied Otsu thresholding and bounding-box detection
+* Performed character centering, padding, resizing and normalization
+* Used pretrained ResNet50 for deep feature extraction
+* Implemented SVM-based character classification
 * Experimented with SVM, Random Forest and XGBoost classifiers
-* Integrated the recognition workflow into a web application
+* Developed a web interface for handwritten character recognition
 
-**Tech:** Python · PyTorch · Torchvision · OpenCV · Scikit-learn · XGBoost · NumPy · Pandas · React · TypeScript
+**Tech:** Python · PyTorch · Torchvision · ResNet50 · OpenCV · Scikit-learn · SVM · XGBoost · NumPy · Pandas · React · TypeScript
 
-🔗 **Repository:**
+🔗 **Repository:**  
 https://github.com/shraddhaA2/handwritten-amharic-character-recognition
 
 ---
 
 ## 📄 AI Resume Analyzer
 
-An AI-powered web application that analyzes resumes using **ATS-oriented evaluation** and generates automated improvement suggestions.
+**An AI-powered web application that analyzes resumes using ATS-oriented evaluation and generates automated improvement suggestions.**
 
 ### Highlights
 
 * Resume analysis and scoring
 * ATS-oriented evaluation
-* PDF/DOCX resume processing
+* PDF and DOCX resume processing
 * Automated improvement suggestions
-* REST API-based backend
+* REST API-based application architecture
 * Generative AI integration using Gemini API
 
 **Tech:** Python · Flask · Gemini API · HTML · CSS · JavaScript
 
-🔗 **Repository:**
+🔗 **Repository:**  
 https://github.com/shraddhaA2/AI-Resume-Analyzer
 
 ---
 
 ## 🧊 Sri Kaveri Ice Plant Commercial Website
 
-A responsive commercial website developed for an industrial ice manufacturing business.
+**A responsive commercial website developed for an industrial ice manufacturing business.**
 
 ### Highlights
 
 * Responsive business interface
 * Product showcase
-* Business-focused design
+* Business-focused user interface
 * Contact and enquiry workflow
 * Mobile-friendly layout
 
 **Tech:** React · TypeScript · Vite · HTML · CSS
 
-🔗 **Website:**
+🔗 **Website:**  
 https://sri-kaveri-ice-plant.onrender.com
 
-🔗 **Repository:**
+🔗 **Repository:**  
 https://github.com/shraddhaA2/sri-kaveri-ice-plant
 
 ---
 
-# 🎯 Areas of Interest
+## 🎯 Areas of Interest
 
-**Artificial Intelligence · Machine Learning · Deep Learning · Computer Vision · Generative AI · RAG · AI Agents · Software Engineering · Backend Development · Developer Tools · Secure & Reliable Software**
+**Software Engineering · Artificial Intelligence · Machine Learning · Deep Learning · Computer Vision · Generative AI · RAG · AI Agents · Full-Stack Development · Web Technologies · Developer Tools · Secure Software Development**
 
 ---
 
-# 🌐 Portfolio
+## 🌐 Portfolio
 
-🔗 **Portfolio:**
+🔗 **Portfolio:**  
 https://shraddha-portfolio-bnof.onrender.com
 
-🔗 **Portfolio Repository:**
+🔗 **Portfolio Repository:**  
 https://github.com/shraddhaA2/shraddha-portfolio
 
 ---
 
-# 🤝 Connect With Me
+## 🤝 Connect With Me
 
 * 💼 **LinkedIn:** https://www.linkedin.com/in/shraddha-ashoka-2b6416295
 * 📧 **Email:** [sherigarshraddha1@gmail.com](mailto:sherigarshraddha1@gmail.com)
